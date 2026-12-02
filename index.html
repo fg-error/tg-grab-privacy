@@ -3,166 +3,356 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TG Grab — Política de privacidad / Privacy policy</title>
-<meta name="description" content="Política de privacidad de TG Grab (com.fg.grabtg) en Google Play.">
+<title>TG Grab — Política de privacidad · Privacy policy</title>
+<meta name="description" content="Política de privacidad de TG Grab (com.fg.grabtg) para Google Play. Privacy policy of TG Grab.">
+<meta name="theme-color" content="#0F2A36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='18 18 72 72'%3E%3Crect x='18' y='18' width='72' height='72' rx='16' fill='%230F2A36'/%3E%3Crect x='37.13' y='38.39' width='33.75' height='18.28' rx='4.22' fill='%2322D3EE'/%3E%3Cpath d='M46.97,44.37 L54,50.55 L61.03,44.37' fill='none' stroke='%23062530' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='39.94' y='59.48' width='28.12' height='3.66' rx='1.83' fill='%231E98C0'/%3E%3Crect x='43.45' y='65.95' width='21.10' height='3.66' rx='1.83' fill='%23135A70'/%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: light dark; --fg:#1d1d1f; --muted:#5f6368; --bg:#ffffff; --line:#e3e3e3; --accent:#1a73e8; }
-  @media (prefers-color-scheme: dark) { :root { --fg:#e8eaed; --muted:#9aa0a6; --bg:#121212; --line:#2c2c2c; --accent:#8ab4f8; } }
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f8f9; --surface: #ffffff; --fg: #10232b; --muted: #55666d; --line: #dde6e9;
+    --accent: #0e8fa8; --accent-soft: #e2f6f9; --hero1: #1B4150; --hero2: #06121A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #071419; --surface: #0e2028; --fg: #e4eef1; --muted: #93a7ae; --line: #1d3640;
+            --accent: #4fdcef; --accent-soft: #0f303a; }
+  }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
-  nav { display:flex; gap:16px; font-size:14px; margin-bottom:24px; }
-  a { color:var(--accent); }
-  h1 { font-size:28px; line-height:1.25; margin:0 0 4px; }
-  h2 { font-size:19px; margin:28px 0 8px; }
-  .meta { color:var(--muted); font-size:14px; margin:0 0 16px; }
-  ul { padding-left:22px; }
-  li { margin:4px 0; }
-  hr { border:0; border-top:1px solid var(--line); margin:56px 0; }
-  code { font-size:14px; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+
+  header { background: linear-gradient(135deg, var(--hero1), #0F2A36 55%, var(--hero2)); color: #eaf8fb; }
+  .hero { max-width: 820px; margin: 0 auto; padding: 28px 20px 36px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 28px; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 18px; }
+  .brand svg { width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 4px 18px rgba(34,211,238,.25); }
+  .lang { display: flex; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15);
+          border-radius: 999px; padding: 3px; }
+  .lang button { border: 0; background: none; color: #cfe9ef; font: inherit; font-size: 14px;
+                 padding: 5px 14px; border-radius: 999px; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: #22D3EE; color: #062530; font-weight: 600; }
+  h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.2; margin: 0 0 8px; }
+  .sub { margin: 0; color: #a9cdd6; font-size: 15px; }
+
+  main { max-width: 820px; margin: 0 auto; padding: 0 20px 64px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-top: 20px; }
+  .info { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; font-size: 15px; }
+  .info dt { color: var(--muted); }
+  .info dd { margin: 0; }
+  .note { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); font-size: 15px; }
+
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 20px; }
+  .pill { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .pill b { display: block; font-size: 15px; margin-bottom: 2px; }
+  .pill span { color: var(--muted); font-size: 14px; line-height: 1.45; display: block; }
+  .pill .ic { width: 28px; height: 28px; border-radius: 8px; background: var(--accent-soft); color: var(--accent);
+              display: grid; place-items: center; margin-bottom: 10px; font-size: 15px; font-weight: 700; }
+
+  nav.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; font-size: 15px; }
+  @media (max-width: 560px) { nav.toc ol { columns: 1; } }
+  nav.toc h2 { margin-top: 0; }
+
+  section h2 { font-size: 19px; margin: 0 0 10px; display: flex; gap: 10px; align-items: baseline; }
+  section h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; }
+  section p:last-child, section ul:last-child { margin-bottom: 0; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  code { font-size: 14px; background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; }
+
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 40px; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
+
+<header>
+  <div class="hero">
+    <div class="top">
+      <div class="brand">
+        <svg viewBox="18 18 72 72" aria-hidden="true">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#1B4150"/><stop offset="0.5" stop-color="#0F2A36"/><stop offset="1" stop-color="#06121A"/>
+            </linearGradient>
+            <radialGradient id="glow" cx="54" cy="48" r="26" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="card" x1="54" y1="38.39" x2="54" y2="56.67" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#6AF7E6"/><stop offset="1" stop-color="#1AC6E6"/>
+            </linearGradient>
+            <linearGradient id="bar1" x1="39.94" y1="0" x2="68.06" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#24B8C4"/><stop offset="1" stop-color="#1E98C0"/>
+            </linearGradient>
+            <linearGradient id="bar2" x1="43.45" y1="0" x2="64.55" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#17707F"/><stop offset="1" stop-color="#135A70"/>
+            </linearGradient>
+          </defs>
+          <rect x="18" y="18" width="72" height="72" fill="url(#bg)"/>
+          <rect x="18" y="18" width="72" height="72" fill="url(#glow)"/>
+          <rect x="37.13" y="38.39" width="33.75" height="18.28" rx="4.22" fill="url(#card)"/>
+          <path d="M46.97,44.37 L54,50.55 L61.03,44.37" fill="none" stroke="#062530" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="39.94" y="59.48" width="28.12" height="3.66" rx="1.83" fill="url(#bar1)"/>
+          <rect x="43.45" y="65.95" width="21.10" height="3.66" rx="1.83" fill="url(#bar2)"/>
+        </svg>
+        TG Grab
+      </div>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div data-l="es">
+      <h1>Política de privacidad</h1>
+      <p class="sub">Última actualización: 2 de diciembre de 2026</p>
+    </div>
+    <div data-l="en" hidden>
+      <h1>Privacy policy</h1>
+      <p class="sub">Last updated: December 2, 2026</p>
+    </div>
+  </div>
+</header>
+
 <main>
-<nav><a href="#es">Español</a><a href="#en">English</a></nav>
 
 <!-- ===================== ESPAÑOL ===================== -->
-<article id="es" lang="es">
-<h1>Política de privacidad — TG Grab</h1>
-<p class="meta">Última actualización: 2 de diciembre de 2026</p>
+<div data-l="es" lang="es">
+  <div class="card">
+    <dl class="info">
+      <dt>App</dt><dd>TG Grab (<code>com.fg.grabtg</code>), en Google Play</dd>
+      <dt>Desarrollador</dt><dd>FG</dd>
+      <dt>Contacto</dt><dd><a href="mailto:fg98ff@gmail.com">fg98ff@gmail.com</a></dd>
+    </dl>
+    <p class="note">TG Grab es una app <strong>no oficial</strong> que usa la API de Telegram (biblioteca TDLib). No está afiliada ni respaldada por Telegram. Funciona con tu propia cuenta de Telegram.</p>
+  </div>
 
-<p><strong>App:</strong> TG Grab (<code>com.fg.grabtg</code>), distribuida en Google Play.<br>
-<strong>Desarrollador:</strong> FG<br>
-<strong>Contacto de privacidad:</strong> <a href="mailto:TU_CORREO">TU_CORREO</a></p>
+  <div class="summary">
+    <div class="pill"><div class="ic">0</div><b>Sin servidores propios</b><span>El desarrollador nunca recibe tus datos.</span></div>
+    <div class="pill"><div class="ic">✕</div><b>Sin rastreo</b><span>Sin anuncios, analítica ni SDK de terceros.</span></div>
+    <div class="pill"><div class="ic">⇄</div><b>Solo Telegram</b><span>La app se conecta únicamente a Telegram, cifrado.</span></div>
+    <div class="pill"><div class="ic">▣</div><b>Todo en tu dispositivo</b><span>Sesión y descargas quedan en tu teléfono.</span></div>
+  </div>
 
-<p>TG Grab es una app <strong>no oficial</strong> que usa la API de Telegram (biblioteca TDLib). No está afiliada ni respaldada por Telegram. Funciona con tu propia cuenta de Telegram. El desarrollador no tiene servidores y no recibe tus datos.</p>
+  <nav class="toc card" aria-label="Contenido">
+    <h2>Contenido</h2>
+    <ol>
+      <li><a href="#es-1">Datos que se envían a Telegram</a></li>
+      <li><a href="#es-2">Datos guardados en tu dispositivo</a></li>
+      <li><a href="#es-3">Archivos descargados</a></li>
+      <li><a href="#es-4">Lo que TG Grab no hace</a></li>
+      <li><a href="#es-5">Permisos</a></li>
+      <li><a href="#es-6">Conservación y eliminación</a></li>
+      <li><a href="#es-7">Menores</a></li>
+      <li><a href="#es-8">Uso responsable</a></li>
+      <li><a href="#es-9">Cambios y contacto</a></li>
+    </ol>
+  </nav>
 
-<h2>1. Datos que se envían a Telegram</h2>
-<p>Para iniciar sesión y mostrar tu contenido, TDLib envía directamente a los servidores de Telegram:</p>
-<ul>
-  <li>Tu número de teléfono y el código de verificación.</li>
-  <li>La verificación de tu contraseña de dos pasos (protocolo SRP: la contraseña en sí no se envía).</li>
-  <li>Datos técnicos: modelo del dispositivo, versión de Android, idioma y versión de la app.</li>
-  <li>Tu dirección IP, que Telegram recibe al conectarse.</li>
-</ul>
-<p>Todo viaja cifrado (MTProto). Telegram trata estos datos según su propia política: <a href="https://telegram.org/privacy">telegram.org/privacy</a>.</p>
-<p>El contenido de tus chats (nombres, fotos, videos, audios y archivos) se recibe de Telegram solo para mostrarlo y, si lo pides, guardarlo en tu dispositivo. TG Grab no envía mensajes ni archivos.</p>
+  <section class="card" id="es-1">
+    <h2><span class="n">1</span>Datos que se envían a Telegram</h2>
+    <p>Para iniciar sesión y mostrar tu contenido, TDLib envía directamente a los servidores de Telegram:</p>
+    <ul>
+      <li>Tu número de teléfono y el código de verificación.</li>
+      <li>La verificación de tu contraseña de dos pasos (protocolo SRP: la contraseña en sí no se envía).</li>
+      <li>Datos técnicos: modelo del dispositivo, versión de Android, idioma y versión de la app.</li>
+      <li>Tu dirección IP, que Telegram recibe al conectarse.</li>
+    </ul>
+    <p>Todo viaja cifrado (MTProto). Telegram trata estos datos según su propia política: <a href="https://telegram.org/privacy">telegram.org/privacy</a>.</p>
+    <p>El contenido de tus chats (nombres, fotos, videos, audios y archivos) se recibe de Telegram solo para mostrarlo y, si lo pides, guardarlo en tu dispositivo. TG Grab no envía mensajes ni archivos.</p>
+  </section>
 
-<h2>2. Datos guardados en tu dispositivo</h2>
-<ul>
-  <li>Tu sesión de Telegram y su caché (base de datos de TDLib), en el almacenamiento privado de la app.</li>
-  <li>Nombre, usuario, teléfono y foto de tus cuentas, para cambiar entre ellas.</li>
-  <li>Los chats que añadiste o fijaste, tu cola de descargas y tu biblioteca de descargas.</li>
-  <li>Tus preferencias (tema, idioma, carpeta de descargas, etc.).</li>
-  <li>Miniaturas y archivos temporales.</li>
-</ul>
-<p>Nada de esto se envía al desarrollador. La sesión y los datos de la app están excluidos de las copias de seguridad en la nube y de la transferencia a otro dispositivo.</p>
+  <section class="card" id="es-2">
+    <h2><span class="n">2</span>Datos guardados en tu dispositivo</h2>
+    <ul>
+      <li>Tu sesión de Telegram y su caché (base de datos de TDLib), en el almacenamiento privado de la app.</li>
+      <li>Nombre, usuario, teléfono y foto de tus cuentas, para cambiar entre ellas.</li>
+      <li>Los chats que añadiste o fijaste, tu cola de descargas y tu biblioteca de descargas.</li>
+      <li>Tus preferencias (tema, idioma, carpeta de descargas, etc.).</li>
+      <li>Miniaturas y archivos temporales.</li>
+    </ul>
+    <p>Nada de esto se envía al desarrollador. La sesión y los datos de la app están excluidos de las copias de seguridad en la nube y de la transferencia a otro dispositivo.</p>
+  </section>
 
-<h2>3. Archivos descargados</h2>
-<p>Los archivos que descargas se guardan en la carpeta privada de la app, en la galería (carpetas «TG Grab») o en la carpeta que elijas. En la galería o en carpetas compartidas, otras apps del dispositivo pueden verlos.</p>
-<p>El contenido <strong>protegido</strong> (chats o mensajes con «restringir guardar contenido») y el contenido <strong>temporal</strong> (autodestrucción, «ver una vez» o secreto) solo se puede ver dentro de la app: TG Grab no permite descargarlo, exportarlo, compartirlo ni abrirlo con otras apps.</p>
+  <section class="card" id="es-3">
+    <h2><span class="n">3</span>Archivos descargados</h2>
+    <p>Los archivos que descargas se guardan en la carpeta privada de la app, en la galería (carpetas «TG Grab») o en la carpeta que elijas. En la galería o en carpetas compartidas, otras apps del dispositivo pueden verlos.</p>
+    <p>El contenido <strong>protegido</strong> (chats o mensajes con «restringir guardar contenido») y el contenido <strong>temporal</strong> (autodestrucción, «ver una vez» o secreto) solo se puede ver dentro de la app: TG Grab no permite descargarlo, exportarlo, compartirlo ni abrirlo con otras apps.</p>
+  </section>
 
-<h2>4. Lo que TG Grab no hace</h2>
-<ul>
-  <li>No tiene anuncios, analítica, rastreadores ni SDK de terceros que recopilen datos.</li>
-  <li>No tiene servidores propios: el desarrollador no recibe, vende ni comparte tus datos.</li>
-</ul>
+  <section class="card" id="es-4">
+    <h2><span class="n">4</span>Lo que TG Grab no hace</h2>
+    <ul>
+      <li>No tiene anuncios, analítica, rastreadores ni SDK de terceros que recopilen datos.</li>
+      <li>No tiene servidores propios: el desarrollador no recibe, vende ni comparte tus datos.</li>
+    </ul>
+  </section>
 
-<h2>5. Permisos</h2>
-<ul>
-  <li><strong>Internet y estado de la red:</strong> para conectarse a Telegram y respetar la opción «Solo Wi-Fi».</li>
-  <li><strong>Notificaciones (opcional):</strong> progreso y fin de las descargas.</li>
-  <li><strong>Servicio en primer plano (sincronización de datos):</strong> para mantener en segundo plano las descargas que inicias.</li>
-  <li><strong>Almacenamiento:</strong> solo en Android 9 o anterior, para guardar en la galería.</li>
-</ul>
+  <section class="card" id="es-5">
+    <h2><span class="n">5</span>Permisos</h2>
+    <ul>
+      <li><strong>Internet y estado de la red:</strong> para conectarse a Telegram y respetar la opción «Solo Wi-Fi».</li>
+      <li><strong>Notificaciones (opcional):</strong> progreso y fin de las descargas.</li>
+      <li><strong>Servicio en primer plano (sincronización de datos):</strong> para mantener en segundo plano las descargas que inicias.</li>
+      <li><strong>Almacenamiento:</strong> solo en Android 9 o anterior, para guardar en la galería.</li>
+    </ul>
+  </section>
 
-<h2>6. Conservación y eliminación</h2>
-<ul>
-  <li>Los datos locales se conservan hasta que cierres sesión, los borres en Ajustes › Almacenamiento o desinstales la app.</li>
-  <li>Al cerrar sesión se eliminan de este dispositivo la sesión, la lista de chats y la cola de descargas de esa cuenta. Tu biblioteca de descargas se conserva hasta que la borres.</li>
-  <li>Al desinstalar la app se elimina todo lo que guardó en su almacenamiento privado. Lo que guardaste en la galería o en otra carpeta sigue allí hasta que lo borres.</li>
-  <li><strong>Cerrar sesión no elimina tu cuenta de Telegram.</strong> TG Grab no crea cuentas; para eliminar tu cuenta de Telegram, hazlo desde Telegram. También puedes cerrar la sesión de TG Grab desde Telegram (Ajustes › Dispositivos).</li>
-</ul>
+  <section class="card" id="es-6">
+    <h2><span class="n">6</span>Conservación y eliminación</h2>
+    <ul>
+      <li>Los datos locales se conservan hasta que cierres sesión, los borres en Ajustes › Almacenamiento o desinstales la app.</li>
+      <li>Al cerrar sesión se eliminan de este dispositivo la sesión, la lista de chats y la cola de descargas de esa cuenta. Tu biblioteca de descargas se conserva hasta que la borres.</li>
+      <li>Al desinstalar la app se elimina todo lo que guardó en su almacenamiento privado. Lo que guardaste en la galería o en otra carpeta sigue allí hasta que lo borres.</li>
+      <li><strong>Cerrar sesión no elimina tu cuenta de Telegram.</strong> TG Grab no crea cuentas; para eliminar tu cuenta de Telegram, hazlo desde Telegram. También puedes cerrar la sesión de TG Grab desde Telegram (Ajustes › Dispositivos).</li>
+    </ul>
+  </section>
 
-<h2>7. Menores</h2>
-<p>La app no está dirigida a menores de edad ni a menores de la edad mínima que exige Telegram.</p>
+  <section class="card" id="es-7">
+    <h2><span class="n">7</span>Menores</h2>
+    <p>La app no está dirigida a menores de edad ni a menores de la edad mínima que exige Telegram.</p>
+  </section>
 
-<h2>8. Uso responsable</h2>
-<p>Eres responsable del contenido que guardas. Respeta los derechos de autor y las condiciones de Telegram.</p>
+  <section class="card" id="es-8">
+    <h2><span class="n">8</span>Uso responsable</h2>
+    <p>Eres responsable del contenido que guardas. Respeta los derechos de autor y las condiciones de Telegram.</p>
+  </section>
 
-<h2>9. Cambios y contacto</h2>
-<p>Esta política puede cambiar; la fecha de arriba indica la última actualización. Para cualquier consulta sobre privacidad, escribe a <a href="mailto:TU_CORREO">TU_CORREO</a>.</p>
-</article>
-
-<hr>
+  <section class="card" id="es-9">
+    <h2><span class="n">9</span>Cambios y contacto</h2>
+    <p>Esta política puede cambiar; la fecha de arriba indica la última actualización. Para cualquier consulta sobre privacidad, escribe a <a href="mailto:fg98ff@gmail.com">fg98ff@gmail.com</a>.</p>
+  </section>
+</div>
 
 <!-- ===================== ENGLISH ===================== -->
-<article id="en" lang="en">
-<h1>Privacy policy — TG Grab</h1>
-<p class="meta">Last updated: December 2, 2026</p>
+<div data-l="en" lang="en" hidden>
+  <div class="card">
+    <dl class="info">
+      <dt>App</dt><dd>TG Grab (<code>com.fg.grabtg</code>), on Google Play</dd>
+      <dt>Developer</dt><dd>FG</dd>
+      <dt>Contact</dt><dd><a href="mailto:fg98ff@gmail.com">fg98ff@gmail.com</a></dd>
+    </dl>
+    <p class="note">TG Grab is an <strong>unofficial</strong> app that uses the Telegram API (TDLib library). It is not affiliated with or endorsed by Telegram. It works with your own Telegram account.</p>
+  </div>
 
-<p><strong>App:</strong> TG Grab (<code>com.fg.grabtg</code>), distributed on Google Play.<br>
-<strong>Developer:</strong> FG<br>
-<strong>Privacy contact:</strong> <a href="mailto:TU_CORREO">TU_CORREO</a></p>
+  <div class="summary">
+    <div class="pill"><div class="ic">0</div><b>No servers of its own</b><span>The developer never receives your data.</span></div>
+    <div class="pill"><div class="ic">✕</div><b>No tracking</b><span>No ads, analytics or third-party SDKs.</span></div>
+    <div class="pill"><div class="ic">⇄</div><b>Telegram only</b><span>The app connects only to Telegram, encrypted.</span></div>
+    <div class="pill"><div class="ic">▣</div><b>All on your device</b><span>Session and downloads stay on your phone.</span></div>
+  </div>
 
-<p>TG Grab is an <strong>unofficial</strong> app that uses the Telegram API (TDLib library). It is not affiliated with or endorsed by Telegram. It works with your own Telegram account. The developer runs no servers and does not receive your data.</p>
+  <nav class="toc card" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#en-1">Data sent to Telegram</a></li>
+      <li><a href="#en-2">Data stored on your device</a></li>
+      <li><a href="#en-3">Downloaded files</a></li>
+      <li><a href="#en-4">What TG Grab does not do</a></li>
+      <li><a href="#en-5">Permissions</a></li>
+      <li><a href="#en-6">Retention and deletion</a></li>
+      <li><a href="#en-7">Children</a></li>
+      <li><a href="#en-8">Responsible use</a></li>
+      <li><a href="#en-9">Changes and contact</a></li>
+    </ol>
+  </nav>
 
-<h2>1. Data sent to Telegram</h2>
-<p>To sign you in and show your content, TDLib sends directly to Telegram's servers:</p>
-<ul>
-  <li>Your phone number and the verification code.</li>
-  <li>The check of your two-step password (SRP protocol: the password itself is not sent).</li>
-  <li>Technical data: device model, Android version, language and app version.</li>
-  <li>Your IP address, which Telegram receives when connecting.</li>
-</ul>
-<p>Everything travels encrypted (MTProto). Telegram handles this data under its own policy: <a href="https://telegram.org/privacy">telegram.org/privacy</a>.</p>
-<p>The content of your chats (names, photos, videos, audio and files) is received from Telegram only to display it and, if you ask, save it on your device. TG Grab does not send messages or files.</p>
+  <section class="card" id="en-1">
+    <h2><span class="n">1</span>Data sent to Telegram</h2>
+    <p>To sign you in and show your content, TDLib sends directly to Telegram's servers:</p>
+    <ul>
+      <li>Your phone number and the verification code.</li>
+      <li>The check of your two-step password (SRP protocol: the password itself is not sent).</li>
+      <li>Technical data: device model, Android version, language and app version.</li>
+      <li>Your IP address, which Telegram receives when connecting.</li>
+    </ul>
+    <p>Everything travels encrypted (MTProto). Telegram handles this data under its own policy: <a href="https://telegram.org/privacy">telegram.org/privacy</a>.</p>
+    <p>The content of your chats (names, photos, videos, audio and files) is received from Telegram only to display it and, if you ask, save it on your device. TG Grab does not send messages or files.</p>
+  </section>
 
-<h2>2. Data stored on your device</h2>
-<ul>
-  <li>Your Telegram session and cache (TDLib database), in the app's private storage.</li>
-  <li>Name, username, phone and photo of your accounts, to switch between them.</li>
-  <li>Chats you added or pinned, your download queue and your download library.</li>
-  <li>Your preferences (theme, language, download folder, etc.).</li>
-  <li>Thumbnails and temporary files.</li>
-</ul>
-<p>None of this is sent to the developer. The session and app data are excluded from cloud backups and device-to-device transfers.</p>
+  <section class="card" id="en-2">
+    <h2><span class="n">2</span>Data stored on your device</h2>
+    <ul>
+      <li>Your Telegram session and cache (TDLib database), in the app's private storage.</li>
+      <li>Name, username, phone and photo of your accounts, to switch between them.</li>
+      <li>Chats you added or pinned, your download queue and your download library.</li>
+      <li>Your preferences (theme, language, download folder, etc.).</li>
+      <li>Thumbnails and temporary files.</li>
+    </ul>
+    <p>None of this is sent to the developer. The session and app data are excluded from cloud backups and device-to-device transfers.</p>
+  </section>
 
-<h2>3. Downloaded files</h2>
-<p>Files you download are saved in the app's private folder, in the gallery ("TG Grab" folders) or in a folder you choose. In the gallery or shared folders, other apps on the device can see them.</p>
-<p><strong>Protected</strong> content (chats or messages with "restrict saving content") and <strong>temporary</strong> content (self-destructing, "view once" or secret) can only be viewed inside the app: TG Grab does not allow downloading, exporting, sharing or opening it with other apps.</p>
+  <section class="card" id="en-3">
+    <h2><span class="n">3</span>Downloaded files</h2>
+    <p>Files you download are saved in the app's private folder, in the gallery ("TG Grab" folders) or in a folder you choose. In the gallery or shared folders, other apps on the device can see them.</p>
+    <p><strong>Protected</strong> content (chats or messages with "restrict saving content") and <strong>temporary</strong> content (self-destructing, "view once" or secret) can only be viewed inside the app: TG Grab does not allow downloading, exporting, sharing or opening it with other apps.</p>
+  </section>
 
-<h2>4. What TG Grab does not do</h2>
-<ul>
-  <li>No ads, analytics, trackers or third-party SDKs that collect data.</li>
-  <li>No servers of its own: the developer does not receive, sell or share your data.</li>
-</ul>
+  <section class="card" id="en-4">
+    <h2><span class="n">4</span>What TG Grab does not do</h2>
+    <ul>
+      <li>No ads, analytics, trackers or third-party SDKs that collect data.</li>
+      <li>No servers of its own: the developer does not receive, sell or share your data.</li>
+    </ul>
+  </section>
 
-<h2>5. Permissions</h2>
-<ul>
-  <li><strong>Internet and network state:</strong> to connect to Telegram and respect the "Wi-Fi only" option.</li>
-  <li><strong>Notifications (optional):</strong> download progress and completion.</li>
-  <li><strong>Foreground service (data sync):</strong> to keep downloads you start running in the background.</li>
-  <li><strong>Storage:</strong> only on Android 9 or lower, to save to the gallery.</li>
-</ul>
+  <section class="card" id="en-5">
+    <h2><span class="n">5</span>Permissions</h2>
+    <ul>
+      <li><strong>Internet and network state:</strong> to connect to Telegram and respect the "Wi-Fi only" option.</li>
+      <li><strong>Notifications (optional):</strong> download progress and completion.</li>
+      <li><strong>Foreground service (data sync):</strong> to keep downloads you start running in the background.</li>
+      <li><strong>Storage:</strong> only on Android 9 or lower, to save to the gallery.</li>
+    </ul>
+  </section>
 
-<h2>6. Retention and deletion</h2>
-<ul>
-  <li>Local data is kept until you sign out, clear it in Settings › Storage, or uninstall the app.</li>
-  <li>Signing out removes that account's session, chat list and download queue from this device. Your download library is kept until you delete it.</li>
-  <li>Uninstalling the app removes everything it stored in its private storage. Files you saved to the gallery or another folder stay there until you delete them.</li>
-  <li><strong>Signing out does not delete your Telegram account.</strong> TG Grab does not create accounts; to delete your Telegram account, do it from Telegram. You can also end the TG Grab session from Telegram (Settings › Devices).</li>
-</ul>
+  <section class="card" id="en-6">
+    <h2><span class="n">6</span>Retention and deletion</h2>
+    <ul>
+      <li>Local data is kept until you sign out, clear it in Settings › Storage, or uninstall the app.</li>
+      <li>Signing out removes that account's session, chat list and download queue from this device. Your download library is kept until you delete it.</li>
+      <li>Uninstalling the app removes everything it stored in its private storage. Files you saved to the gallery or another folder stay there until you delete them.</li>
+      <li><strong>Signing out does not delete your Telegram account.</strong> TG Grab does not create accounts; to delete your Telegram account, do it from Telegram. You can also end the TG Grab session from Telegram (Settings › Devices).</li>
+    </ul>
+  </section>
 
-<h2>7. Children</h2>
-<p>The app is not directed at minors or at anyone under the minimum age required by Telegram.</p>
+  <section class="card" id="en-7">
+    <h2><span class="n">7</span>Children</h2>
+    <p>The app is not directed at minors or at anyone under the minimum age required by Telegram.</p>
+  </section>
 
-<h2>8. Responsible use</h2>
-<p>You are responsible for the content you save. Respect copyright and Telegram's terms.</p>
+  <section class="card" id="en-8">
+    <h2><span class="n">8</span>Responsible use</h2>
+    <p>You are responsible for the content you save. Respect copyright and Telegram's terms.</p>
+  </section>
 
-<h2>9. Changes and contact</h2>
-<p>This policy may change; the date above shows the last update. For any privacy question, write to <a href="mailto:TU_CORREO">TU_CORREO</a>.</p>
-</article>
+  <section class="card" id="en-9">
+    <h2><span class="n">9</span>Changes and contact</h2>
+    <p>This policy may change; the date above shows the last update. For any privacy question, write to <a href="mailto:fg98ff@gmail.com">fg98ff@gmail.com</a>.</p>
+  </section>
+</div>
+
+<footer>© 2026 FG · TG Grab</footer>
 </main>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.lang button');
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.getAttribute('data-l') !== lang; });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+      document.title = lang === 'en' ? 'TG Grab — Privacy policy' : 'TG Grab — Política de privacidad';
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { setLang(b.dataset.lang); history.replaceState(null, '', '#' + b.dataset.lang); });
+    });
+    var h = location.hash.slice(1);
+    var initial = h.indexOf('en') === 0 ? 'en'
+                : h.indexOf('es') === 0 ? 'es'
+                : ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+    setLang(initial);
+  })();
+</script>
 </body>
 </html>
